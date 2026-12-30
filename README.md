@@ -1,6 +1,6 @@
 # Circuit Cascade
 
-A console puzzle game written in C++ for the Programming Fundamentals (CS1002) lab semester project at FAST NUCES Chiniot-Faisalabad.
+A console puzzle game written in C++ for the Programming Fundamentals Lab semester project at FAST NUCES Chiniot-Faisalabad.
 
 Rotate and swap wire tiles on an 8x8 board to connect a power **source (S)** to one or more **batteries (B)**. When a circuit is completed, the powered tiles are scored and replaced with new random tiles. If the new tiles form another circuit, you get a **cascade** with a bigger multiplier.
 
