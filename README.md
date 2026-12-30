@@ -76,6 +76,4 @@ The code includes four built-in test boards (set `DEV_TEST` to 1 to 4 near the t
 
 BCS-1B, FAST NUCES Chiniot-Faisalabad. Course instructor: Nimra Khalid.
 
-## Note on AI use
 
-AI assistance was used as a coding helper and learning aid, as allowed by the course. The design, testing and report were done by the authors.
